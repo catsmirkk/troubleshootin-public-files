@@ -29,6 +29,8 @@ onRecieveScript = function(){
     
     Global.pushLetter('v4letter');
     Global.pushLetter("plushie");
+
+    trace("you just made a million cosmos");
     
     //modifiers
     Global.setModifier("encoreCreditsMusic", true);
