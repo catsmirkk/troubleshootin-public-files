@@ -1,18 +1,6 @@
 v3.5.5
-------<v3.5.3>------
-Visual Fixes in JP Date Sim.
-Tweaked JP Dialogue in main game.
-Added clear song data to Freeplay.
-Added better update redirecting.
-
-------<v3.5.4>------
-Removed April Fools modifiers.
-Fixed missing JP dialogue.
-Added an extra Plushie to collect.
-
-------<v3.5.5>------
-Fixed a crash associated with Plushie Mayhem.
-Fixed a bug with the v2 title screen easter egg.
+------<v3.6.0>------
+fucked some fuck shit
 %
 
 onRecieveScript = function(){
