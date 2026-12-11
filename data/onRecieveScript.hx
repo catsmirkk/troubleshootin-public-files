@@ -15,8 +15,7 @@ Fixed a crash associated with Plushie Mayhem.
 Fixed a bug with the v2 title screen easter egg.
 %
 
-onRecieveScript = function()
-{
+onRecieveScript = function(){
     //init stuff
     Global.merchLink = "https://craftifyx.com/products/ready-to-ship-nitro";
     Global.announcementMessages = [
