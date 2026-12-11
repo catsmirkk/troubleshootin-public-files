@@ -19,8 +19,8 @@ onRecieveScript = function(){
     //init stuff
     Global.merchLink = "https://craftifyx.com/products/ready-to-ship-nitro";
     Global.announcementMessages = [
-    "Check out the new D-Sides update! 2 Troubleshootin' collab songs have been added."
-    //"The Nitro plushie is back on sale for a limited time! Check out Craftify's website by selecting 'MERCH'!"
+        "Check out the new D-Sides update! 2 Troubleshootin' collab songs have been added."
+        //"The Nitro plushie is back on sale for a limited time! Check out Craftify's website by selecting 'MERCH'!"
     ];
     Global.swagMessages = [
     //["Happy Birthday", "Torrent!"]
@@ -41,7 +41,7 @@ onRecieveScript = function(){
         Global.pushLetter('dsidescollab');
         
         if (FlxG.save.data.birthdayMode != null)
-        Global.setModifier("birthdayMode", FlxG.save.data.birthdayMode);
+            Global.setModifier("birthdayMode", FlxG.save.data.birthdayMode);
     }
     
     //this statement works. yay
