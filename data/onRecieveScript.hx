@@ -23,8 +23,8 @@ onRecieveScript = function(){
         //"The Nitro plushie is back on sale for a limited time! Check out Craftify's website by selecting 'MERCH'!"
     ];
     Global.swagMessages = [
-    //["Happy Birthday", "Torrent!"]
-    //["you just made","a million cosmos"]
+        //["Happy Birthday", "Torrent!"]
+        //["you just made","a million cosmos"]
     ];
     
     Global.pushLetter('v4letter');
