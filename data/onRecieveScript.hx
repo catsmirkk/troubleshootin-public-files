@@ -1,6 +1,14 @@
-v3.5.5
+v3.6.1
 ------<v3.6.0>------
-fucked some fuck shit
+Added Spanish Localization
+Fixed Jukebox bugs
+Updated some song/stage visuals
+Added missing SFX
+Fixed some sprite offsets
+Date Sim bug fixes
+General bug fixes
+Added "Experiments" to Options
+Added the horses
 %
 
 onRecieveScript = function(){
@@ -23,19 +31,29 @@ onRecieveScript = function(){
     //modifiers
     Global.setModifier("encoreCreditsMusic", true);
     Global.setModifier("randomChimpEvent", false);
-    
-    if (Global.gameVersion == "3.6.01111"){
+    // Global.setModifier("doFunnyPlushWhat", false); //never turn this back on
+
+    if (Global.gameVersion == "3.6.0"){
+        //re-enable kaiju nitro plush on title screen
+        Global.setModifier("aprilFools", false);
+        //ask bios plushie campain duration
+        Global.setModifier("plushieDuration", "ALL ETERNITY");
+        //can ask bios abt plushie
+        Global.setModifier("askBiosPlushieAd", true);
+
+        //new letters
         Global.pushLetter('birthday');
         Global.pushLetter('dsidescollab');
         
         if (FlxG.save.data.birthdayMode != null)
             Global.setModifier("birthdayMode", FlxG.save.data.birthdayMode);
+
+
     }
-    
-    //this statement works. yay
+
     if (Global.gameVersion == "v3.5.5"){
-        //Global.swagMessages = [
-        //["test line", Std.string(Global.gameVersion)]
-        //];
+        Global.announcementMessages = [
+            "v3.6.0 is out now! Head over to Gamejolt/Gamebanana to download the update."
+        ];
     }
 }
