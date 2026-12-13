@@ -36,10 +36,10 @@ onRecieveScript = function(){
     if (Global.gameVersion == "v3.6.0")
     { 
         //modifiers -- aprilfools just lets the giant nitro plush thing happen. I think
-        Global.setModifier("aprilFools", false);
-        Global.setModifier("plushieDuration", "AVAILABLE FOR:\nALL ETERNITY\n(~10 PLUSHIES\nREMAINING)");
+        Global.setModifier("aprilFools", true);
         Global.setModifier("askBiosPlushieAd", true);
-
+        Global.setModifier("plushieDuration", "AVAILABLE FOR:\nALL ETERNITY\n(~10 PLUSHIES\nREMAINING)");
+        
         //new letters
         Global.pushLetter('birthday');
         Global.pushLetter('dsidescollab');
