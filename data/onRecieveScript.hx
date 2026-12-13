@@ -56,7 +56,6 @@ onRecieveScript = function(){
             Global.setModifier("birthdayMode", FlxG.save.data.birthdayMode);
 
         trace("set birthdyagdmode");
-
         trace("you just made a million cosmos 2!!!!!!!");
     }
 
