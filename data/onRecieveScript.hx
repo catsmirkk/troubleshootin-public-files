@@ -38,7 +38,7 @@ onRecieveScript = function(){
         Global.setModifier("aprilFools", false);
         trace("april fools disabled");
         //ask bios plushie campain duration
-        Global.setModifier("plushieDuration", "ALL ETERNITY");
+        Global.setModifier("plushieDuration", "AVAILABLE FOR:\nALL ETERNITY");
         trace("plushie duration set to: whatrever");
         //can ask bios abt plushie
         Global.setModifier("askBiosPlushieAd", true);
