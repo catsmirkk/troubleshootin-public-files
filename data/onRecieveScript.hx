@@ -1,4 +1,4 @@
-v3.6.1
+v3.6.67.LOl
 ------<v3.6.0>------
 Added Spanish Localization
 Fixed Jukebox bugs
@@ -12,7 +12,7 @@ Added the horses
 %
 
 onRecieveScript = function(){
-    //init stuff
+    //init
     Global.merchLink = "https://craftifyx.com/products/ready-to-ship-nitro";
     Global.announcementMessages = [
         "Check out the new D-Sides update! 2 Troubleshootin' collab songs have been added."
@@ -30,19 +30,15 @@ onRecieveScript = function(){
     //modifiers
     Global.setModifier("encoreCreditsMusic", true);
     Global.setModifier("randomChimpEvent", false);
-    // Global.setModifier("doFunnyPlushWhat", false); //never turn this back on
+    Global.setModifier("doFunnyPlushWhat", false);
 
-    if (Global.gameVersion == "v3.6.0"){ //cant forget the v in the version name :skull:
-        trace("starting troubleshootin' collab stuff");
-        //re-enable kaiju nitro plush on title screen
+    //cant forget the v in the version name :skull:
+    if (Global.gameVersion == "v3.6.0")
+    { 
+        //modifiers -- aprilfools just lets the giant nitro plush thing happen. I think
         Global.setModifier("aprilFools", false);
-        trace("april fools disabled");
-        //ask bios plushie campain duration
-        Global.setModifier("plushieDuration", "AVAILABLE FOR:\nALL ETERNITY");
-        trace("plushie duration set to: whatrever");
-        //can ask bios abt plushie
+        Global.setModifier("plushieDuration", "AVAILABLE FOR:\nALL ETERNITY\n(~10 PLUSHIES\nREMAINING)");
         Global.setModifier("askBiosPlushieAd", true);
-        trace("ask bios plushie ad enabled");
 
         //new letters
         Global.pushLetter('birthday');
@@ -52,9 +48,6 @@ onRecieveScript = function(){
         
         if (FlxG.save.data.birthdayMode != null)
             Global.setModifier("birthdayMode", FlxG.save.data.birthdayMode);
-
-        trace("set birthdyagdmode");
-        trace("you just made a million cosmos 2!!!!!!!");
     }
 
     if (Global.gameVersion == "v3.5.5"){
