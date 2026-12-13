@@ -23,18 +23,16 @@ onRecieveScript = function(){
         //["you just made","a million cosmos"]
     ];
     
+    //basic letters
     Global.pushLetter('v4letter');
     Global.pushLetter("plushie");
-
-    trace("you just made a million cosmos");
-    trace("game version: " + Global.gameVersion);
     
     //modifiers
     Global.setModifier("encoreCreditsMusic", true);
     Global.setModifier("randomChimpEvent", false);
     // Global.setModifier("doFunnyPlushWhat", false); //never turn this back on
 
-    if (Global.gameVersion == "3.6.0"){
+    if (Global.gameVersion == "v3.6.0"){ //cant forget the v in the version name :skull:
         trace("starting troubleshootin' collab stuff");
         //re-enable kaiju nitro plush on title screen
         Global.setModifier("aprilFools", false);
@@ -65,5 +63,5 @@ onRecieveScript = function(){
         ];
     }
 
-    trace("finished");
+    trace("game version: " + Global.gameVersion);
 }
