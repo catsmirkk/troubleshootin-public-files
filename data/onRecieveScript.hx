@@ -48,7 +48,7 @@ onRecieveScript = function(){
         if (FlxG.save.data.birthdayMode != null)
             Global.setModifier("birthdayMode", FlxG.save.data.birthdayMode);
 
-
+        trace("you just made a million cosmos 2!!!!!!!");
     }
 
     if (Global.gameVersion == "v3.5.5"){
