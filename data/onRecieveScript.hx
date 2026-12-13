@@ -27,6 +27,7 @@ onRecieveScript = function(){
     Global.pushLetter("plushie");
 
     trace("you just made a million cosmos");
+    trace("game version: " + Global.gameVersion);
     
     //modifiers
     Global.setModifier("encoreCreditsMusic", true);
