@@ -35,19 +35,27 @@ onRecieveScript = function(){
     // Global.setModifier("doFunnyPlushWhat", false); //never turn this back on
 
     if (Global.gameVersion == "3.6.0"){
+        trace("starting troubleshootin' collab stuff");
         //re-enable kaiju nitro plush on title screen
         Global.setModifier("aprilFools", false);
+        trace("april fools disabled");
         //ask bios plushie campain duration
         Global.setModifier("plushieDuration", "ALL ETERNITY");
+        trace("plushie duration set to: " + Global.getModifier("plushieDuration"));
         //can ask bios abt plushie
         Global.setModifier("askBiosPlushieAd", true);
+        trace("ask bios plushie ad enabled");
 
         //new letters
         Global.pushLetter('birthday');
         Global.pushLetter('dsidescollab');
+
+        trace("pushed letters: ");
         
         if (FlxG.save.data.birthdayMode != null)
             Global.setModifier("birthdayMode", FlxG.save.data.birthdayMode);
+
+        trace("set birthdyagdmode");
 
         trace("you just made a million cosmos 2!!!!!!!");
     }
@@ -57,4 +65,6 @@ onRecieveScript = function(){
             "v3.6.0 is out now! Head over to Gamejolt/Gamebanana to download the update."
         ];
     }
+
+    trace("onRecieveScript finished");
 }
