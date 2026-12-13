@@ -65,5 +65,5 @@ onRecieveScript = function(){
         ];
     }
 
-    trace("recieve htingy finished");
+    trace("finished");
 }
