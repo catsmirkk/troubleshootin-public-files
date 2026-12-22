@@ -1,4 +1,4 @@
-v3.6.67.LOl
+v3.6.0
 ------<v3.6.0>------
 Added Spanish Localization
 Fixed Jukebox bugs
