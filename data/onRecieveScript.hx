@@ -48,11 +48,11 @@ onRecieveScript = function(){
         // if (MainMenuRewrite.EnvelopeSubstate.letters.contains("dsidescollab"))
         //     MainMenuRewrite.EnvelopeSubstate.letters.insert(MainMenuRewrite.EnvelopeSubstate.letters.length - 1, "dsidescollab");
 
-        for (letter in ["v4letter", "plushie", "dsidescollab"])
-        {
-            if (MainMenuRewrite.EnvelopeSubstate.letters.contains(letter))
-                MainMenuRewrite.EnvelopeSubstate.letters.insert(MainMenuRewrite.EnvelopeSubstate.letters.length - 1, letter);
-        }
+        // for (letter in ["v4letter", "plushie", "dsidescollab"])
+        // {
+        //     if (MainMenuRewrite.EnvelopeSubstate.letters.contains(letter))
+        //         MainMenuRewrite.EnvelopeSubstate.letters.insert(MainMenuRewrite.EnvelopeSubstate.letters.length - 1, letter);
+        // }
 
         trace("pushed letters: ");
         
