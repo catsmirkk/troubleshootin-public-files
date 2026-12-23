@@ -48,6 +48,10 @@ onRecieveScript = function(){
         
         if (FlxG.save.data.birthdayMode != null)
             Global.setModifier("birthdayMode", FlxG.save.data.birthdayMode);
+
+        Global.CONSTANTS.merchLink = "https://craftifyx.com/products/ready-to-ship-nitro";
+        Global.CONSTANTS.discordLink = "https://discord.gg/tjxYt4v2gU";
+        Global.discordLink = "https://discord.gg/tjxYt4v2gU";
     }
 
     if (Global.gameVersion == "v3.5.5"){
